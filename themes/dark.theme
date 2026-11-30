@@ -1,0 +1,36 @@
+# dark.theme - dark UI and canvas. Diagram colors are drawn with inverted lightness, so default light boxes become
+# dark boxes with light text; files keep their true colors (Settings > View > Dark-mode colors turns it off).
+base = dark
+canvas.bg = #1e1f22
+canvas.grid_minor = #26272b
+canvas.grid_major = #303136
+canvas.selection = #4c9bff
+canvas.selection_locked = #ff9a3c
+canvas.adapt_colors = 1
+canvas.border_shade = 0.55
+overlay.handle = #4c9bff
+overlay.handle_fill = #1e1f22
+overlay.rubber = #4c9bff
+overlay.guide = #ff4fb0
+overlay.attach = #3ccf7a
+ruler.bg = #2a2b2f
+ruler.text = #a8a8a8
+ruler.tick = #5a5b60
+ruler.mark = #4c9bff
+split.color = #3a3b40
+status.ok = #6fd07f
+status.err = #ff6b6b
+ui.WindowBg = #25262a
+ui.PopupBg = #2b2c31f8
+ui.FrameBg = #33343a
+ui.Button = #3a3c43
+ui.ButtonHovered = #4a4d57
+ui.ButtonActive = #2f5fa8
+icon.select = #64b5f6
+icon.box = #ffa726
+icon.arrow = #ce93d8
+icon.history = #4db6ac
+icon.delete = #ef5350
+icon.save = #81c784
+icon.fit = #ffd54f
+icon.rare = #7d8590

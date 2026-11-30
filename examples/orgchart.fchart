@@ -1,0 +1,20 @@
+fastchart 1
+# Hand-written example. Omitted fields take defaults; arrows between boxes route themselves.
+box id=1 x=420 y=0 w=200 h=70 fill=#1f4e79 color=#ffffff size=16 bold=1 text="Jane Doe\nChief Executive Officer"
+box id=2 x=60 y=160 w=180 h=60 text="Engineering\nAlex Kim"
+box id=3 x=430 y=160 w=180 h=60 text="Product\nSam Lee"
+box id=4 x=800 y=160 w=180 h=60 fill=#fde2c4 text="Operations\nRiya Patel"
+box id=5 x=0 y=300 w=140 h=50 fill=#d4f0d4 size=12 text="Platform team"
+box id=6 x=160 y=300 w=140 h=50 fill=#d4f0d4 size=12 text="Apps team"
+box id=7 x=430 y=300 w=180 h=80 fill=#faf3c0 size=12 text="A longer note that wraps onto several lines inside the box"
+box id=9 x=1060 y=0 w=220 h=90 fill=#ffffff align=left valign=top text="[center][b][size=16]Rich text[/size][/b]\n[color=#c00000]red[/color], [b]bold[/b] and [size=18]big[/size] words\n[right]a right-aligned line"
+box id=8 x=800 y=300 w=180 h=50 fill=#e4e4e4 lock=1 text="Locked box"
+arrow from=1 to=2
+arrow from=1 to=3
+arrow from=1 to=4
+arrow from=2 to=5
+arrow from=2 to=6
+arrow from=3 to=7 color=#c00000 width=3
+arrow from=4 to=8
+# free arrow with explicit end points and handles
+arrow p0=1040,190 c0=1120,190 c1=1120,330 p1=990,325 color=#1a73e8 heads=both

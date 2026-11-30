@@ -1,0 +1,12 @@
+# tv.theme - for a big screen at 1-3 m: larger UI text and handles, thicker rulers, higher contrast.
+font.px = 20
+handle.px = 6.5
+ruler.px = 26
+ruler.text = #222222
+ruler.tick = #707070
+canvas.grid_minor = #e2e2e2
+canvas.grid_major = #c8c8c8
+canvas.border_shade = 0.45
+style.FramePadding = 7,4
+style.ItemSpacing = 8,5
+style.FrameBorderSize = 1.5

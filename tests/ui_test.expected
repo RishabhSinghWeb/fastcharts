@@ -1,0 +1,360 @@
+DUMP boxes=1 arrows=0 selBoxes=1 selArrows=0 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 sel text="CEO"
+DUMP boxes=2 arrows=1 selBoxes=0 selArrows=1 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 text="CEO"
+  box 1 300,300 160x60 group=0 text=""
+  arrow 0 0->1 p0=100,130 c0=100,215 c1=380,215 p1=380,300 group=0 sel
+DUMP boxes=2 arrows=1 selBoxes=1 selArrows=0 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 text="CEO"
+  box 1 500,400 160x60 group=0 sel text=""
+  arrow 0 0->1 p0=100,130 c0=100,215 c1=580,315 p1=580,400 group=0
+DUMP boxes=2 arrows=1 selBoxes=0 selArrows=0 undo=1 redo=1 modified=1
+  box 0 20,70 160x60 group=0 text="CEO"
+  box 1 300,300 160x60 group=0 text=""
+  arrow 0 0->1 p0=100,130 c0=100,215 c1=380,215 p1=380,300 group=0
+DUMP boxes=2 arrows=1 selBoxes=2 selArrows=1 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=1 sel text="CEO"
+  box 1 300,300 160x60 group=1 sel text=""
+  arrow 0 0->1 p0=100,130 c0=100,215 c1=380,215 p1=380,300 group=1 sel
+DUMP boxes=2 arrows=1 selBoxes=2 selArrows=1 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=1 sel locked text="CEO"
+  box 1 300,300 160x60 group=1 sel locked text=""
+  arrow 0 0->1 p0=100,130 c0=100,215 c1=380,215 p1=380,300 group=1 sel locked
+DUMP boxes=2 arrows=1 selBoxes=0 selArrows=1 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 text="CEO"
+  box 1 300,300 160x60 group=0 text=""
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=380,215 p1=380,300 group=0 sel
+DUMP boxes=2 arrows=1 selBoxes=1 selArrows=0 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 text="CEO"
+  box 1 300,300 220x100 group=0 sel text=""
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=410,215 p1=410,300 group=0
+DUMP boxes=4 arrows=2 selBoxes=2 selArrows=1 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 text="CEO"
+  box 1 300,300 220x100 group=0 text=""
+  box 2 650,440 160x60 group=0 sel text="CEO"
+  box 3 930,670 220x100 group=0 sel text=""
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=410,215 p1=410,300 group=0
+  arrow 1 2->3 p0=730,500 c0=670,590 c1=1040,585 p1=1040,670 group=0 sel
+DUMP boxes=2 arrows=1 selBoxes=0 selArrows=0 undo=1 redo=1 modified=0
+  box 0 20,70 160x60 group=0 text="CEO"
+  box 1 300,300 220x100 group=0 text=""
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=410,215 p1=410,300 group=0
+DUMP boxes=2 arrows=1 selBoxes=1 selArrows=0 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 sel text="CEO
+Boss"
+  box 1 300,300 220x100 group=0 text=""
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=410,215 p1=410,300 group=0
+DUMP boxes=2 arrows=1 selBoxes=0 selArrows=1 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 text="CEO
+Boss"
+  box 1 300,300 220x100 group=0 text=""
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=410,215 p1=410,300 group=0 sel heads=3
+DUMP boxes=3 arrows=1 selBoxes=1 selArrows=0 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 text="CEO
+Boss"
+  box 1 300,300 220x100 group=0 text=""
+  box 4 700,100 100x60 group=0 sel text=""
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=410,215 p1=410,300 group=0 heads=3
+DUMP boxes=2 arrows=1 selBoxes=0 selArrows=0 undo=1 redo=1 modified=1
+  box 0 20,70 160x60 group=0 text="CEO
+Boss"
+  box 1 300,300 220x100 group=0 text=""
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=410,215 p1=410,300 group=0 heads=3
+DUMP boxes=3 arrows=1 selBoxes=1 selArrows=0 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 text="CEO
+Boss"
+  box 1 300,300 220x100 group=0 text=""
+  box 5 1020,570 160x60 group=0 sel text="[b]heading[/b]
+arst
+
+arst"
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=410,215 p1=410,300 group=0 heads=3
+DUMP boxes=3 arrows=1 selBoxes=1 selArrows=0 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 text="CEO
+Boss"
+  box 1 300,300 220x100 group=0 text=""
+  box 5 1020,570 160x60 group=0 sel text="[b]heading[/b]
+arst
+
+arst!"
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=410,215 p1=410,300 group=0 heads=3
+VIEW 750.0,405.0 zoom=1.000
+VIEW 850.0,505.0 zoom=1.000
+DUMP boxes=3 arrows=1 selBoxes=1 selArrows=0 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 text="CEO
+Boss"
+  box 1 300,300 220x100 group=0 text=""
+  box 5 1020,570 160x60 group=0 sel text="[b]heading[/b]
+arst
+
+arst!"
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=410,215 p1=410,300 group=0 heads=3
+DUMP boxes=3 arrows=1 selBoxes=2 selArrows=0 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 sel text="CEO
+Boss"
+  box 1 300,300 220x100 group=0 text=""
+  box 5 1020,570 160x60 group=0 sel text="[b]heading[/b]
+arst
+
+arst!"
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=410,215 p1=410,300 group=0 heads=3
+DUMP boxes=3 arrows=2 selBoxes=0 selArrows=1 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 text="CEO
+Boss"
+  box 1 300,300 220x100 group=0 text=""
+  box 5 1020,570 160x60 group=0 text="[b]heading[/b]
+arst
+
+arst!"
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=410,215 p1=410,300 group=0 heads=3
+  arrow 2 0->1 p0=180,100 c0=240,100 c1=240,350 p1=300,350 group=0 sel
+DUMP boxes=3 arrows=2 selBoxes=0 selArrows=1 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 text="CEO
+Boss"
+  box 1 300,300 220x100 group=0 text=""
+  box 5 1020,570 160x60 group=0 text="[b]heading[/b]
+arst
+
+arst!"
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=410,215 p1=410,300 group=0 heads=3 width=4
+  arrow 2 0->1 p0=180,100 c0=240,100 c1=240,350 p1=300,350 group=0 sel width=4
+DUMP boxes=3 arrows=2 selBoxes=0 selArrows=0 undo=1 redo=1 modified=1
+  box 0 20,70 160x60 group=0 text="CEO
+Boss"
+  box 1 300,300 220x100 group=0 text=""
+  box 5 1020,570 160x60 group=0 text="[b]heading[/b]
+arst
+
+arst!"
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=410,215 p1=410,300 group=0 heads=3
+  arrow 2 0->1 p0=180,100 c0=240,100 c1=240,350 p1=300,350 group=0
+DUMP boxes=4 arrows=3 selBoxes=1 selArrows=0 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 text="CEO
+Boss"
+  box 1 300,300 220x100 group=0 text=""
+  box 5 1020,570 160x60 group=0 text="[b]heading[/b]
+arst
+
+arst!"
+  box 6 20,190 160x60 group=0 sel text="Dev"
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=410,215 p1=410,300 group=0 heads=3
+  arrow 2 0->1 p0=180,100 c0=240,100 c1=240,350 p1=300,350 group=0
+  arrow 3 0->6 p0=100,130 c0=100,160 c1=100,160 p1=100,190 group=0 width=4 auto
+DUMP boxes=5 arrows=4 selBoxes=1 selArrows=0 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 text="CEO
+Boss"
+  box 1 300,300 220x100 group=0 text=""
+  box 5 1020,570 160x60 group=0 text="[b]heading[/b]
+arst
+
+arst!"
+  box 6 20,190 160x60 group=0 text="Dev"
+  box 7 220,190 160x60 group=0 sel text="QA"
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=410,215 p1=410,300 group=0 heads=3
+  arrow 2 0->1 p0=180,100 c0=240,100 c1=240,350 p1=300,350 group=0
+  arrow 3 0->6 p0=100,130 c0=100,160 c1=100,160 p1=100,190 group=0 width=4 auto
+  arrow 4 0->7 p0=100,130 c0=100,160 c1=300,160 p1=300,190 group=0 width=4 auto
+DUMP boxes=6 arrows=4 selBoxes=1 selArrows=0 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 text="CEO
+Boss"
+  box 1 300,300 220x100 group=0 text=""
+  box 5 1020,570 160x60 group=0 text="[b]heading[/b]
+arst
+
+arst!"
+  box 6 20,190 160x60 group=0 text="Dev"
+  box 7 220,190 160x60 group=0 text="QA"
+  box 8 420,210 160x60 group=0 sel text="Ops"
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=410,215 p1=410,300 group=0 heads=3
+  arrow 2 0->1 p0=180,100 c0=240,100 c1=240,350 p1=300,350 group=0
+  arrow 3 0->6 p0=100,130 c0=100,160 c1=100,160 p1=100,190 group=0 width=4 auto
+  arrow 4 0->7 p0=100,130 c0=100,160 c1=300,160 p1=300,190 group=0 width=4 auto
+DUMP boxes=6 arrows=4 selBoxes=1 selArrows=0 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 text="CEO
+Boss"
+  box 1 300,300 220x100 group=0 text=""
+  box 5 1020,570 160x60 group=0 text="[b]heading[/b]
+arst
+
+arst!"
+  box 6 20,190 160x60 group=0 text="Dev"
+  box 7 220,190 160x60 group=0 sel text="QA"
+  box 8 420,210 160x60 group=0 text="Ops"
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=410,215 p1=410,300 group=0 heads=3
+  arrow 2 0->1 p0=180,100 c0=240,100 c1=240,350 p1=300,350 group=0
+  arrow 3 0->6 p0=100,130 c0=100,160 c1=100,160 p1=100,190 group=0 width=4 auto
+  arrow 4 0->7 p0=100,130 c0=100,160 c1=300,160 p1=300,190 group=0 width=4 auto
+DUMP boxes=6 arrows=4 selBoxes=1 selArrows=0 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 text="CEO
+Boss"
+  box 1 300,300 220x100 group=0 sel text=""
+  box 5 1020,570 160x60 group=0 text="[b]heading[/b]
+arst
+
+arst!"
+  box 6 20,190 160x60 group=0 text="Dev"
+  box 7 220,190 160x60 group=0 text="QA"
+  box 8 420,210 160x60 group=0 text="Ops"
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=410,215 p1=410,300 group=0 heads=3
+  arrow 2 0->1 p0=180,100 c0=240,100 c1=240,350 p1=300,350 group=0
+  arrow 3 0->6 p0=100,130 c0=100,160 c1=100,160 p1=100,190 group=0 width=4 auto
+  arrow 4 0->7 p0=100,130 c0=100,160 c1=300,160 p1=300,190 group=0 width=4 auto
+DUMP boxes=6 arrows=5 selBoxes=1 selArrows=0 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 text="CEO
+Boss"
+  box 1 300,300 220x100 group=0 text=""
+  box 5 1020,570 160x60 group=0 text="[b]heading[/b]
+arst
+
+arst!"
+  box 6 20,190 160x60 group=0 text="Dev"
+  box 7 220,190 160x60 group=0 sel text="QA"
+  box 8 420,210 160x60 group=0 text="Ops"
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=410,215 p1=410,300 group=0 heads=3
+  arrow 2 0->1 p0=180,100 c0=240,100 c1=240,350 p1=300,350 group=0
+  arrow 3 0->6 p0=100,130 c0=100,160 c1=100,160 p1=100,190 group=0 width=4 auto
+  arrow 4 0->7 p0=100,130 c0=100,160 c1=300,160 p1=300,190 group=0 width=4 auto
+  arrow 5 1->7 p0=410,300 c0=410,275 c1=300,275 p1=300,250 group=0 width=4 auto
+DUMP boxes=6 arrows=6 selBoxes=1 selArrows=0 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 text="CEO
+Boss"
+  box 1 300,300 220x100 group=0 text=""
+  box 5 1020,570 160x60 group=0 text="[b]heading[/b]
+arst
+
+arst!"
+  box 6 20,190 160x60 group=0 sel text="Dev"
+  box 7 220,190 160x60 group=0 text="QA"
+  box 8 420,210 160x60 group=0 text="Ops"
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=410,215 p1=410,300 group=0 heads=3
+  arrow 2 0->1 p0=180,100 c0=240,100 c1=240,350 p1=300,350 group=0
+  arrow 3 0->6 p0=100,130 c0=100,160 c1=100,160 p1=100,190 group=0 width=4 auto
+  arrow 4 0->7 p0=100,130 c0=100,160 c1=300,160 p1=300,190 group=0 width=4 auto
+  arrow 5 1->7 p0=410,300 c0=410,275 c1=300,275 p1=300,250 group=0 width=4 auto
+  arrow 6 6->7 p0=180,220 c0=200,220 c1=200,220 p1=220,220 group=0 width=4 auto
+DUMP boxes=7 arrows=7 selBoxes=1 selArrows=0 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 text="CEO
+Boss"
+  box 1 300,300 220x100 group=0 text=""
+  box 5 1020,570 160x60 group=0 text="[b]heading[/b]
+arst
+
+arst!"
+  box 6 20,190 160x60 group=0 text="Dev"
+  box 7 220,190 160x60 group=0 text="QA"
+  box 8 420,210 160x60 group=0 text="Ops"
+  box 9 20,310 160x60 group=0 sel text="Kid"
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=410,215 p1=410,300 group=0 heads=3
+  arrow 2 0->1 p0=180,100 c0=240,100 c1=240,350 p1=300,350 group=0
+  arrow 3 0->6 p0=100,130 c0=100,160 c1=100,160 p1=100,190 group=0 width=4 auto
+  arrow 4 0->7 p0=100,130 c0=100,160 c1=300,160 p1=300,190 group=0 width=4 auto
+  arrow 5 1->7 p0=410,300 c0=410,275 c1=300,275 p1=300,250 group=0 width=4 auto
+  arrow 6 6->7 p0=180,220 c0=200,220 c1=200,220 p1=220,220 group=0 width=4 auto
+  arrow 7 6->9 p0=100,250 c0=100,280 c1=100,280 p1=100,310 group=0 width=4 auto
+DUMP boxes=7 arrows=7 selBoxes=1 selArrows=0 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 text="CEO
+Boss"
+  box 1 300,300 220x100 group=0 text=""
+  box 5 1020,570 160x60 group=0 text="[b]heading[/b]
+arst
+
+arst!"
+  box 6 20,190 160x60 group=0 text="Dev"
+  box 7 220,190 160x60 group=0 text="QA"
+  box 8 420,210 160x60 group=0 text="Ops"
+  box 9 520,-190 160x60 group=0 sel text="Kid"
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=410,215 p1=410,300 group=0 heads=3
+  arrow 2 0->1 p0=180,100 c0=240,100 c1=240,350 p1=300,350 group=0
+  arrow 3 0->6 p0=100,130 c0=100,160 c1=100,160 p1=100,190 group=0 width=4 auto
+  arrow 4 0->7 p0=100,130 c0=100,160 c1=300,160 p1=300,190 group=0 width=4 auto
+  arrow 5 1->7 p0=410,300 c0=410,275 c1=300,275 p1=300,250 group=0 width=4 auto
+  arrow 6 6->7 p0=180,220 c0=200,220 c1=200,220 p1=220,220 group=0 width=4 auto
+  arrow 7 6->9 p0=180,220 c0=350,220 c1=350,-160 p1=520,-160 group=0 width=4 auto
+DUMP boxes=7 arrows=7 selBoxes=1 selArrows=0 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 text="CEO
+Boss"
+  box 1 300,300 220x100 group=0 text=""
+  box 5 1020,570 160x60 group=0 text="[b]heading[/b]
+arst
+
+arst!"
+  box 6 20,190 160x60 group=0 sel text="Dev"
+  box 7 220,190 160x60 group=0 text="QA"
+  box 8 420,210 160x60 group=0 text="Ops"
+  box 9 520,-190 160x60 group=0 text="Kid"
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=410,215 p1=410,300 group=0 heads=3
+  arrow 2 0->1 p0=180,100 c0=240,100 c1=240,350 p1=300,350 group=0
+  arrow 3 0->6 p0=100,130 c0=100,310 c1=100,310 p1=100,490 group=0 width=4 auto
+  arrow 4 0->7 p0=100,130 c0=100,160 c1=300,160 p1=300,190 group=0 width=4 auto
+  arrow 5 1->7 p0=410,300 c0=410,275 c1=300,275 p1=300,250 group=0 width=4 auto
+  arrow 6 6->7 p0=100,490 c0=100,370 c1=300,370 p1=300,250 group=0 width=4 auto
+  arrow 7 6->9 p0=100,490 c0=100,165 c1=310,-160 p1=520,-160 group=0 width=4 auto
+DUMP boxes=7 arrows=7 selBoxes=1 selArrows=0 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 text="CEO
+Boss"
+  box 1 300,300 220x100 group=0 text=""
+  box 5 1020,570 160x60 group=0 text="[b]heading[/b]
+arst
+
+arst!"
+  box 6 20,190 160x60 group=0 sel text="Dev"
+  box 7 220,190 160x60 group=0 text="QA"
+  box 8 420,210 160x60 group=0 text="Ops"
+  box 9 520,-190 160x60 group=0 text="Kid"
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=410,215 p1=410,300 group=0 heads=3
+  arrow 2 0->1 p0=180,100 c0=240,100 c1=240,350 p1=300,350 group=0
+  arrow 3 0->6 p0=100,130 c0=100,160 c1=100,160 p1=100,190 group=0 width=4 auto
+  arrow 4 0->7 p0=100,130 c0=100,160 c1=300,160 p1=300,190 group=0 width=4 auto
+  arrow 5 1->7 p0=410,300 c0=410,275 c1=300,275 p1=300,250 group=0 width=4 auto
+  arrow 6 6->7 p0=180,220 c0=200,220 c1=200,220 p1=220,220 group=0 width=4 auto
+  arrow 7 6->9 p0=180,220 c0=350,220 c1=350,-160 p1=520,-160 group=0 width=4 auto
+DUMP boxes=7 arrows=7 selBoxes=1 selArrows=0 undo=1 redo=0 modified=1
+  box 0 20,70 160x60 group=0 text="CEO
+Boss"
+  box 1 300,300 220x100 group=0 text=""
+  box 5 1020,570 160x60 group=0 text="[b]heading[/b]
+arst
+
+arst!"
+  box 6 20,590 160x60 group=0 sel text="Dev"
+  box 7 220,190 160x60 group=0 text="QA"
+  box 8 420,210 160x60 group=0 text="Ops"
+  box 9 520,-190 160x60 group=0 text="Kid"
+  arrow 0 0->1 p0=100,130 c0=40,220 c1=410,215 p1=410,300 group=0 heads=3
+  arrow 2 0->1 p0=180,100 c0=240,100 c1=240,350 p1=300,350 group=0
+  arrow 3 0->6 p0=100,130 c0=100,360 c1=100,360 p1=100,590 group=0 width=4 auto
+  arrow 4 0->7 p0=100,130 c0=100,160 c1=300,160 p1=300,190 group=0 width=4 auto
+  arrow 5 1->7 p0=410,300 c0=410,275 c1=300,275 p1=300,250 group=0 width=4 auto
+  arrow 6 6->7 p0=100,590 c0=100,420 c1=300,420 p1=300,250 group=0 width=4 auto
+  arrow 7 6->9 p0=100,590 c0=100,215 c1=310,-160 p1=520,-160 group=0 width=4 auto
+DUMP boxes=5 arrows=2 selBoxes=0 selArrows=0 undo=0 redo=0 modified=0
+  box 0 0,0 200x100 group=0 style=radius:12,bw:2,border:#e2e8f0,pad:6,lh:0,wrap:1 fill=#ffffff text=""
+  box 1 10,10 180x40 group=0 align=1,1 style=radius:0,bw:0,border:auto,pad:0,lh:1.5,wrap:0 fill=#00000000 text="[b]Title[/b] [i]it[/i] [m]mono[/m]"
+  box 2 10,60 80x30 group=0 style=radius:999,bw:0,border:auto,pad:6,lh:0,wrap:1 fill=#3b82f680 text="chip"
+  box 3 240,0 120x100 group=0 style=radius:0,bw:0,border:auto,pad:6,lh:0,wrap:1 fill=#0f172a img=../examples/img/mark.png,fit:1 text=""
+  box 4 400,20 160x60 group=0 text="plain"
+  arrow 0 0->3 p0=200,50 c0=220,50 c1=220,50 p1=240,50 group=0 dash=1
+  arrow 1 3->4 p0=360,50 c0=380,50 c1=380,50 p1=400,50 group=0 heads=0 dash=2
+DUMP boxes=10 arrows=4 selBoxes=5 selArrows=2 undo=1 redo=0 modified=1
+  box 0 0,0 200x100 group=0 style=radius:12,bw:2,border:#e2e8f0,pad:6,lh:0,wrap:1 fill=#ffffff text=""
+  box 1 10,10 180x40 group=0 align=1,1 style=radius:0,bw:0,border:auto,pad:0,lh:1.5,wrap:0 fill=#00000000 text="[b]Title[/b] [i]it[/i] [m]mono[/m]"
+  box 2 10,60 80x30 group=0 style=radius:999,bw:0,border:auto,pad:6,lh:0,wrap:1 fill=#3b82f680 text="chip"
+  box 3 240,0 120x100 group=0 style=radius:0,bw:0,border:auto,pad:6,lh:0,wrap:1 fill=#0f172a img=../examples/img/mark.png,fit:1 text=""
+  box 4 400,20 160x60 group=0 text="plain"
+  box 5 20,20 200x100 group=0 sel style=radius:12,bw:2,border:#e2e8f0,pad:6,lh:0,wrap:1 fill=#ffffff text=""
+  box 6 30,30 180x40 group=0 sel align=1,1 style=radius:0,bw:0,border:auto,pad:0,lh:1.5,wrap:0 fill=#00000000 text="[b]Title[/b] [i]it[/i] [m]mono[/m]"
+  box 7 30,80 80x30 group=0 sel style=radius:999,bw:0,border:auto,pad:6,lh:0,wrap:1 fill=#3b82f680 text="chip"
+  box 8 260,20 120x100 group=0 sel style=radius:0,bw:0,border:auto,pad:6,lh:0,wrap:1 fill=#0f172a img=../examples/img/mark.png,fit:1 text=""
+  box 9 420,40 160x60 group=0 sel text="plain"
+  arrow 0 0->3 p0=200,50 c0=220,50 c1=220,50 p1=240,50 group=0 dash=1
+  arrow 1 3->4 p0=360,50 c0=380,50 c1=380,50 p1=400,50 group=0 heads=0 dash=2
+  arrow 2 5->8 p0=220,70 c0=240,70 c1=240,70 p1=260,70 group=0 sel dash=1
+  arrow 3 8->9 p0=380,70 c0=400,70 c1=400,70 p1=420,70 group=0 sel heads=0 dash=2
+DUMP boxes=5 arrows=2 selBoxes=0 selArrows=0 undo=0 redo=1 modified=1
+  box 0 0,0 200x100 group=0 style=radius:12,bw:2,border:#e2e8f0,pad:6,lh:0,wrap:1 fill=#ffffff text=""
+  box 1 10,10 180x40 group=0 align=1,1 style=radius:0,bw:0,border:auto,pad:0,lh:1.5,wrap:0 fill=#00000000 text="[b]Title[/b] [i]it[/i] [m]mono[/m]"
+  box 2 10,60 80x30 group=0 style=radius:999,bw:0,border:auto,pad:6,lh:0,wrap:1 fill=#3b82f680 text="chip"
+  box 3 240,0 120x100 group=0 style=radius:0,bw:0,border:auto,pad:6,lh:0,wrap:1 fill=#0f172a img=../examples/img/mark.png,fit:1 text=""
+  box 4 400,20 160x60 group=0 text="plain"
+  arrow 0 0->3 p0=200,50 c0=220,50 c1=220,50 p1=240,50 group=0 dash=1
+  arrow 1 3->4 p0=360,50 c0=380,50 c1=380,50 p1=400,50 group=0 heads=0 dash=2

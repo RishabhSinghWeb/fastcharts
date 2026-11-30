@@ -1,0 +1,109 @@
+fastchart 1
+doc font=Inter
+# Every style key at work. Regenerate the picture with:
+#   ./fastchart examples/primitives.fchart -export examples/primitives.png -export-scale 2
+# Boxes draw in file order: a card, then the text boxes on it (fill=#00000000 bw=0 pad=0), then anything over them.
+# page: one rounded box under everything
+box id=1 x=0 y=0 w=1560 h=1240 fill=#f1f5f9 radius=28 bw=0
+box id=2 x=40 y=30 w=900 h=52 fill=#00000000 bw=0 pad=0 size=38 color=#0f172a lh=1.2 align=left valign=top text="[b]fastchart primitives[/b]"
+box id=3 x=40 y=84 w=1080 h=24 fill=#00000000 bw=0 pad=0 size=14 color=#475569 align=left valign=top lh=1.4 text="Every style key in one file. Render it: [m]./fastchart examples/primitives.fchart -export out.png -export-scale 2[/m]"
+# pills: radius larger than half the height
+box id=4 x=1150 y=40 w=120 h=34 fill=#dcfce7 radius=999 bw=0 color=#166534 size=13 bold=1 text="  rounded"
+box id=5 x=1282 y=40 w=120 h=34 fill=#dbeafe radius=999 bw=0 color=#1e40af size=13 bold=1 text="  images"
+box id=6 x=1414 y=40 w=120 h=34 fill=#fef3c7 radius=999 bw=0 color=#92400e size=13 bold=1 text="  fonts"
+# card 1: radius, border, bw
+box id=7 x=40 y=130 w=480 h=320 fill=#ffffff radius=18 border=#e2e8f0 bw=1
+box id=8 x=64 y=148 w=432 h=26 fill=#00000000 bw=0 pad=0 size=18 color=#0f172a align=left valign=top lh=1.4 text="[b]Shapes[/b]"
+box id=9 x=64 y=176 w=432 h=20 fill=#00000000 bw=0 pad=0 size=12 color=#64748b align=left valign=top lh=1.4 text="[m]radius=N  border=#rrggbb[aa]  bw=N[/m]"
+box id=10 x=64 y=214 w=130 h=80 fill=#eff6ff radius=14 border=#3b82f6 bw=2 size=12 color=#1e3a8a text="radius=14\nborder, bw=2"
+box id=11 x=210 y=214 w=130 h=80 fill=#fff7ed radius=22 border=#f97316 bw=6 size=12 color=#9a3412 text="bw=6"
+box id=12 x=356 y=214 w=140 h=80 fill=#00000000 radius=10 border=#0f172a bw=1.5 size=12 color=#0f172a text="outline only\nfill alpha 00"
+box id=13 x=64 y=314 w=180 h=44 fill=#0f172a radius=999 bw=0 color=#f8fafc size=13 text="pill: radius=999"
+box id=14 x=260 y=306 w=60 h=60 fill=#fee2e2 radius=999 border=#ef4444 bw=2 color=#dc2626 size=26 text=""
+box id=15 x=336 y=306 w=60 h=60 fill=#7c3aed radius=999 bw=0 color=#ffffff size=24 bold=1 text="7"
+box id=16 x=412 y=314 w=84 h=44 fill=#fde68a radius=6 bw=3 size=12 color=#78350f text="bw only"
+box id=17 x=64 y=382 w=432 h=44 fill=#f8fafc radius=8 border=#0f172a40 bw=4 size=12 color=#334155 text="border=#0f172a40: a translucent border on an opaque fill"
+# card 2: fill alpha blends in file order, also over text
+box id=18 x=540 y=130 w=480 h=320 fill=#ffffff radius=18 border=#e2e8f0 bw=1
+box id=19 x=564 y=148 w=432 h=26 fill=#00000000 bw=0 pad=0 size=18 color=#0f172a align=left valign=top lh=1.4 text="[b]Fill alpha[/b]"
+box id=20 x=564 y=176 w=432 h=20 fill=#00000000 bw=0 pad=0 size=12 color=#64748b align=left valign=top lh=1.4 text="[m]fill=#rrggbbaa  (with any style key)[/m]"
+box id=21 x=564 y=214 w=432 h=212 fill=#0f172a radius=14 bw=0
+box id=22 x=600 y=234 w=130 h=130 fill=#ef4444b0 radius=999 bw=0
+box id=23 x=670 y=234 w=130 h=130 fill=#22c55eb0 radius=999 bw=0
+box id=24 x=635 y=290 w=130 h=130 fill=#3b82f6b0 radius=999 bw=0
+box id=25 x=820 y=234 w=160 h=60 fill=#00000000 bw=0 pad=0 size=13 color=#e2e8f0 align=left valign=top lh=1.4 text="[b]Text box[/b]\nfill=#00000000 bw=0"
+box id=26 x=820 y=306 w=160 h=100 fill=#00000000 bw=0 pad=0 size=12 color=#94a3b8 align=left valign=top lh=1.4 text="This paragraph is under a 60% white panel that comes later in the file."
+box id=27 x=810 y=344 w=176 h=70 fill=#ffffff99 radius=10 border=#ffffff bw=1 size=12 color=#0f172a valign=bottom pad=8 text="glass: #ffffff99"
+# card 3: pad, lh, wrap
+box id=28 x=1040 y=130 w=480 h=320 fill=#ffffff radius=18 border=#e2e8f0 bw=1
+box id=29 x=1064 y=148 w=432 h=26 fill=#00000000 bw=0 pad=0 size=18 color=#0f172a align=left valign=top lh=1.4 text="[b]Text layout[/b]"
+box id=30 x=1064 y=176 w=432 h=20 fill=#00000000 bw=0 pad=0 size=12 color=#64748b align=left valign=top lh=1.4 text="[m]pad=N  lh=F  wrap=0[/m]"
+box id=31 x=1064 y=214 w=136 h=100 fill=#f1f5f9 border=#cbd5e1 bw=1 pad=0 align=left valign=top size=13 color=#0f172a text="pad=0\ntop left"
+box id=32 x=1212 y=214 w=136 h=100 fill=#f1f5f9 border=#cbd5e1 bw=1 pad=18 align=left valign=top size=13 color=#0f172a text="pad=18\ntop left"
+box id=33 x=1360 y=214 w=136 h=100 fill=#f1f5f9 border=#cbd5e1 bw=1 align=left valign=top size=13 color=#0f172a text="default\npad 6"
+box id=34 x=1064 y=326 w=136 h=100 fill=#ecfeff border=#67e8f9 bw=1 lh=1 pad=8 align=left valign=top size=14 color=#155e75 text="lh=1\nlines\ntouch"
+box id=35 x=1212 y=326 w=136 h=100 fill=#ecfeff border=#67e8f9 bw=1 lh=1.9 pad=8 align=left valign=top size=14 color=#155e75 text="lh=1.9\nlines\nbreathe"
+box id=36 x=1360 y=326 w=136 h=44 fill=#fdf4ff border=#e879f9 bw=1 size=11 color=#86198f text="this long line wraps inside the box"
+box id=37 x=1360 y=382 w=136 h=44 fill=#fdf4ff border=#e879f9 bw=1 wrap=0 size=11 color=#86198f align=left text="wrap=0 never wraps\nonly at \\n"
+# card 4: images. Paths are relative to this file
+box id=38 x=40 y=470 w=730 h=360 fill=#ffffff radius=18 border=#e2e8f0 bw=1
+box id=39 x=64 y=488 w=682 h=26 fill=#00000000 bw=0 pad=0 size=18 color=#0f172a align=left valign=top lh=1.4 text="[b]Images[/b]"
+box id=40 x=64 y=516 w=682 h=20 fill=#00000000 bw=0 pad=0 size=12 color=#64748b align=left valign=top lh=1.4 text="[m]img=\"path\"  fit=contain|cover|stretch[/m]"
+box id=41 x=64 y=554 w=160 h=150 fill=#0f172a radius=12 bw=0 img="img/sunset.jpg"
+box id=42 x=64 y=674 w=160 h=30 fill=#0f172a99 bw=0 color=#ffffff size=12 text="fit=contain"
+box id=43 x=236 y=554 w=160 h=150 fill=#0f172a radius=12 bw=0 img="img/sunset.jpg" fit=cover
+box id=44 x=236 y=674 w=160 h=30 fill=#0f172a99 bw=0 color=#ffffff size=12 text="fit=cover"
+box id=45 x=408 y=554 w=160 h=150 fill=#0f172a radius=12 bw=0 img="img/sunset.jpg" fit=stretch
+box id=46 x=408 y=674 w=160 h=30 fill=#0f172a99 bw=0 color=#ffffff size=12 text="fit=stretch"
+box id=47 x=588 y=554 w=150 h=150 fill=#dbeafe radius=999 border=#2563eb bw=3 img="img/mark.png"
+box id=48 x=588 y=710 w=150 h=20 fill=#00000000 bw=0 pad=0 size=11 color=#64748b align=center valign=top lh=1.4 text="PNG alpha over the fill"
+box id=49 x=64 y=720 w=332 h=86 fill=#00000000 radius=10 bw=0 img="img/sunset.jpg" fit=cover
+box id=50 x=64 y=720 w=332 h=86 fill=#00000055 radius=10 bw=0 color=#ffffff size=13 lh=1.5 text="[b]A later box is the caption[/b]\ncover + radius, text box on top"
+box id=51 x=408 y=720 w=164 h=86 fill=#ffffff radius=10 border=#cbd5e1 bw=1 img="img/not-there.png"
+box id=52 x=408 y=810 w=164 h=16 fill=#00000000 bw=0 pad=0 size=11 color=#64748b align=center valign=top lh=1.4 text="a missing file"
+# card 5: fonts. doc font=Inter above; what Inter lacks comes from DejaVu Sans, then Material Icons
+box id=53 x=790 y=470 w=730 h=360 fill=#ffffff radius=18 border=#e2e8f0 bw=1
+box id=54 x=814 y=488 w=682 h=26 fill=#00000000 bw=0 pad=0 size=18 color=#0f172a align=left valign=top lh=1.4 text="[b]Fonts and rich text[/b]"
+box id=55 x=814 y=516 w=682 h=20 fill=#00000000 bw=0 pad=0 size=12 color=#64748b align=left valign=top lh=1.4 text="[m]doc font=Inter   [[i] [[m]   fallback: DejaVu Sans, Material Icons[/m]"
+box id=56 x=814 y=554 w=330 h=150 fill=#00000000 bw=0 pad=0 size=14 color=#1f2937 lh=1.55 align=left valign=top text="[b][size=22]Inter, this document[/size][/b]\nTypography: AV To We Ty, kerned.\nRegular, [i]italic[/i], [b]bold[/b], [b][i]bold italic[/i][/b].\nCode: [m]box.radius = min(w, h) / 2[/m]\n[i]italic [m]mono_too()[/m] nested[/i], [color=#dc2626]color[/color], [size=20]size[/size]"
+box id=57 x=1166 y=554 w=330 h=150 fill=#f8fafc radius=10 border=#e2e8f0 bw=1 img="img/font-dejavu.png" fit=contain
+box id=58 x=1156 y=708 w=350 h=16 fill=#00000000 bw=0 pad=0 size=11 color=#64748b align=center valign=top lh=1.4 text="the same block without the doc line (an image made with -export)"
+box id=59 x=814 y=732 w=682 h=80 fill=#00000000 bw=0 pad=0 size=14 color=#1f2937 lh=1.7 align=left valign=top text="[b]Fallback[/b]  Inter has no chess or weather signs, DejaVu Sans does: ♞ ♜ ☀ ☂ ✈ ⚑ ✂ ♫\n[b]Icons[/b]  [color=#2563eb][/color] home  [color=#16a34a][/color] check  [color=#dc2626][/color] favorite  [color=#7c3aed][/color] settings  [color=#ea580c][/color] warning  [size=22][/size] any size"
+# card 6: arrow patterns, and chains: one connection as several records (straight pieces and quarter arcs, one group,
+# the head on the last). They join without seams and a dash pattern runs through all of them
+box id=60 x=40 y=850 w=1480 h=350 fill=#ffffff radius=18 border=#e2e8f0 bw=1
+box id=61 x=64 y=868 w=1432 h=26 fill=#00000000 bw=0 pad=0 size=18 color=#0f172a align=left valign=top lh=1.4 text="[b]Arrows[/b]"
+box id=62 x=64 y=896 w=1432 h=20 fill=#00000000 bw=0 pad=0 size=12 color=#64748b align=left valign=top lh=1.4 text="[m]dash=1 (dashed)  dash=2 (dotted)   chain: several arrows, same group=N[/m]"
+box id=63 x=80 y=988 w=150 h=56 fill=#eff6ff radius=12 border=#3b82f6 bw=1.5 color=#1e3a8a size=14 bold=1 text="Plan"
+box id=64 x=340 y=934 w=150 h=56 fill=#f0fdf4 radius=12 border=#22c55e bw=1.5 color=#14532d size=14 bold=1 text="Build"
+box id=65 x=340 y=1042 w=150 h=56 fill=#fefce8 radius=12 border=#eab308 bw=1.5 color=#713f12 size=14 bold=1 text="Review"
+box id=66 x=600 y=988 w=150 h=56 fill=#fdf2f8 radius=12 border=#ec4899 bw=1.5 color=#831843 size=14 bold=1 text="Ship"
+arrow p0=155,988 c0=155,983.333 c1=155,978.667 p1=155,974 group=1 color=#3b82f6 width=2 heads=none
+arrow p0=155,974 c0=155,967.373 c1=160.373,962 p1=167,962 group=1 color=#3b82f6 width=2 heads=none
+arrow p0=167,962 c0=224.667,962 c1=282.333,962 p1=340,962 group=1 color=#3b82f6 width=2
+arrow p0=155,1044 c0=155,1048.67 c1=155,1053.33 p1=155,1058 group=2 color=#eab308 width=2 dash=1 heads=none
+arrow p0=155,1058 c0=155,1064.63 c1=160.373,1070 p1=167,1070 group=2 color=#eab308 width=2 dash=1 heads=none
+arrow p0=167,1070 c0=224.667,1070 c1=282.333,1070 p1=340,1070 group=2 color=#eab308 width=2 dash=1
+arrow p0=700,1044 c0=700,1066 c1=700,1088 p1=700,1110 group=3 color=#64748b width=2 dash=2 heads=none
+arrow p0=700,1110 c0=700,1117.73 c1=693.732,1124 p1=686,1124 group=3 color=#64748b width=2 dash=2 heads=none
+arrow p0=686,1124 c0=498.667,1124 c1=311.333,1124 p1=124,1124 group=3 color=#64748b width=2 dash=2 heads=none
+arrow p0=124,1124 c0=116.268,1124 c1=110,1117.73 p1=110,1110 group=3 color=#64748b width=2 dash=2 heads=none
+arrow p0=110,1110 c0=110,1088 c1=110,1066 p1=110,1044 group=3 color=#64748b width=2 dash=2
+box id=67 x=340 y=1104 w=150 h=16 fill=#00000000 bw=0 pad=0 size=11 color=#64748b align=center valign=top lh=1.4 text="feedback"
+arrow from=64 to=66 fa=1,0.5 ta=0,0.35 color=#22c55e width=2
+arrow from=65 to=66 fa=1,0.5 ta=0,0.65 color=#ec4899 width=2 dash=2
+arrow from=65 to=64 fa=0.5,0 ta=0.5,1 color=#64748b width=1.5 dash=1 heads=both
+box id=68 x=80 y=1142 w=700 h=40 fill=#00000000 bw=0 pad=0 size=12 color=#64748b align=left valign=top lh=1.4 text="Plan to Build, Plan to Review and the feedback loop are chains: straight pieces and quarter arcs in one group, head on the last. They draw as one line, and the dash pattern runs through the bends."
+box id=69 x=840 y=937 w=150 h=18 fill=#00000000 bw=0 pad=0 size=12 color=#475569 align=left valign=top lh=1.4 text="[m]width=1 dash=1[/m]"
+arrow p0=1000,946 p1=1480,946 c0=1160,946 c1=1320,946 color=#0f172a width=1 dash=1 heads=none
+box id=70 x=840 y=971 w=150 h=18 fill=#00000000 bw=0 pad=0 size=12 color=#475569 align=left valign=top lh=1.4 text="[m]width=2 dash=1[/m]"
+arrow p0=1000,980 p1=1480,980 c0=1160,980 c1=1320,980 color=#0f172a width=2 dash=1
+box id=71 x=840 y=1005 w=150 h=18 fill=#00000000 bw=0 pad=0 size=12 color=#475569 align=left valign=top lh=1.4 text="[m]width=4 dash=1[/m]"
+arrow p0=1000,1014 p1=1480,1014 c0=1160,1014 c1=1320,1014 color=#0f172a width=4 dash=1
+box id=72 x=840 y=1039 w=150 h=18 fill=#00000000 bw=0 pad=0 size=12 color=#475569 align=left valign=top lh=1.4 text="[m]width=1 dash=2[/m]"
+arrow p0=1000,1048 p1=1480,1048 c0=1160,1048 c1=1320,1048 color=#0f172a width=1 dash=2 heads=none
+box id=73 x=840 y=1073 w=150 h=18 fill=#00000000 bw=0 pad=0 size=12 color=#475569 align=left valign=top lh=1.4 text="[m]width=2 dash=2[/m]"
+arrow p0=1000,1082 p1=1480,1082 c0=1160,1082 c1=1320,1082 color=#0f172a width=2 dash=2
+box id=74 x=840 y=1107 w=150 h=18 fill=#00000000 bw=0 pad=0 size=12 color=#475569 align=left valign=top lh=1.4 text="[m]width=4 dash=2[/m]"
+arrow p0=1000,1116 p1=1480,1116 c0=1160,1116 c1=1320,1116 color=#0f172a width=4 dash=2
+arrow p0=1000,1140 c0=1140,1100 c1=1340,1180 p1=1480,1140 color=#7c3aed width=3 dash=2 heads=both

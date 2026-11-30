@@ -1,0 +1,54 @@
+# common.theme - every theme key with the light look. Each theme file (see THEMES in src/theme.cpp) overrides any
+# of these. Colors: #rgb, #rrggbb or #rrggbbaa. Sizes are UI units at 100% scale. Files reload when saved.
+
+base = light                      # ImGui palette to start from: light, dark or classic
+font.px = 16                      # UI font size
+handle.px = 4.5                   # half size of selection handles
+
+canvas.bg = #ffffff
+canvas.grid_minor = #ececec
+canvas.grid_major = #dbdbdb
+canvas.selection = #1a73f2        # border of selected boxes, selected arrows
+canvas.selection_locked = #eb731a
+canvas.border_shade = 0.55        # box border = fill color x this
+canvas.adapt_colors = 0           # 1: draw diagram colors with inverted lightness (dark themes); files keep true colors
+
+overlay.handle = #1a73f2
+overlay.handle_fill = #ffffff
+overlay.guide = #e0218a           # snap-to-align guides
+overlay.rubber = #1a73f2          # rubber band, new box and arrow previews
+overlay.attach = #14a050          # box an arrow end will attach to
+
+ruler.px = 20                     # ruler thickness
+ruler.bg = #f3f3f3
+ruler.text = #555555
+ruler.tick = #9a9a9a
+ruler.mark = #1a73f2              # mouse position and selection extent
+split.color = #c8c8c8             # bar between split views
+
+status.ok = #1a7326
+status.err = #bf1a1a
+
+# icon colors (src/icons.h): the most used icons each have a color, rarely used ones are muted, the rest take the
+# text color. A toggled-on icon gets a tint of its color as background
+icon.select = #1e88e5             # select tool
+icon.box = #ef6c00                # box tool
+icon.arrow = #8e24aa              # arrow tool
+icon.history = #00897b            # undo, redo
+icon.delete = #e53935             # delete
+icon.save = #2e7d32               # save
+icon.fit = #b8860b                # fit
+icon.rare = #8a9099               # new, save as, export, split, stats, effi, settings, help, stress test, debug info
+
+# ImGui sizes: style.<ImGuiStyle member> = value or x,y
+style.FrameRounding = 3
+style.FrameBorderSize = 1
+style.WindowRounding = 4
+style.PopupRounding = 3
+style.GrabRounding = 3
+style.FramePadding = 5,3
+style.ItemSpacing = 6,4
+style.WindowPadding = 6,5
+
+# ImGui colors: ui.<ImGuiCol name> = color, for example:
+# ui.WindowBg = #f2f2f2

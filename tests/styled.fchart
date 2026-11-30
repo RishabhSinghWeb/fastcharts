@@ -1,0 +1,10 @@
+fastchart 1
+doc font=Inter
+# ui_test.txt opens this: every style key once
+box id=1 x=0 y=0 w=200 h=100 fill=#ffffff radius=12 border=#e2e8f0 bw=2
+box id=2 x=10 y=10 w=180 h=40 fill=#00000000 bw=0 pad=0 lh=1.5 wrap=0 align=left valign=top text="[b]Title[/b] [i]it[/i] [m]mono[/m]"
+box id=3 x=10 y=60 w=80 h=30 fill=#3b82f680 radius=999 bw=0 text="chip"
+box id=4 x=240 y=0 w=120 h=100 fill=#0f172a bw=0 img="../examples/img/mark.png" fit=cover
+box id=5 x=400 y=20 text="plain"
+arrow from=1 to=4 dash=1
+arrow from=4 to=5 dash=2 heads=none

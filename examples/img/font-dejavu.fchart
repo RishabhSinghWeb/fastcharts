@@ -1,0 +1,3 @@
+fastchart 1
+# No doc line: the default font. Exported at scale 3 to font-dejavu.png, which primitives.fchart shows as an image.
+box id=1 x=0 y=0 w=330 h=150 fill=#00000000 bw=0 pad=0 lh=1.55 align=left valign=top size=14 color=#1f2937 text="[b][size=22]DejaVu Sans, the default[/size][/b]\nTypography: AV To We Ty, kerned.\nRegular, [i]italic[/i], [b]bold[/b], [b][i]bold italic[/i][/b].\nCode: [m]box.radius = min(w, h) / 2[/m]\n[i]italic [m]mono_too()[/m] nested[/i], [color=#dc2626]color[/color], [size=20]size[/size]"

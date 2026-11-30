@@ -1,0 +1,264 @@
+# UI self-test, drives the real input paths:
+#   ./fastchart --gpu default --size 1600,1000 --script tests/ui_test.txt
+# Coordinates are world units; an empty document starts at zoom 1 with the origin near the top-left.
+wait 3
+
+# double-click empty canvas: new box centered there (snapped), text editing opens
+dclick 100 100
+wait 3
+type CEO
+key enter
+dump
+
+# box tool: drag out a box
+key r
+drag 300 300 460 360
+key v
+
+# arrow tool: drag from box 0 to box 1 (auto anchors: bottom -> top, S-curve handles)
+key a
+drag 100 100 380 330
+key v
+shot build/ui_arrow_selected.png
+dump
+
+# moving box 1 drags the attached arrow end; undo restores it
+drag 380 330 580 430
+dump
+key ctrl+z
+dump
+
+# rubber band selects everything; group; one click then selects the whole group
+drag -20 -20 900 900
+key ctrl+g
+click 700 700
+click 100 100
+dump
+
+# locked objects survive delete
+key ctrl+shift+l
+key delete
+dump
+key ctrl+shift+l
+key ctrl+shift+g
+
+# select the arrow by clicking its curve, then drag its start handle to bend it
+click 240 215
+drag 100 215 40 215
+dump
+
+# resize box 1 from its bottom-right handle: the arrow end stays on the top-center anchor
+click 380 330
+drag 460 360 520 400
+shot build/ui_box_selected.png
+dump
+
+# copy everything and paste at the mouse (Esc first: Ctrl+A on one selected box starts an arrow)
+key escape
+key ctrl+a
+key ctrl+c
+wmouse 900 600
+key ctrl+v
+dump
+key ctrl+z
+save build/ui_test.fchart
+shot build/ui_test.png
+dump
+
+# Shift+Enter adds a line, Enter finishes the edit
+dclick 100 100
+wait 3
+key shift+enter
+type Boss
+key enter
+dump
+
+# right-click near the start of the selected arrow adds an arrowhead there
+click 232 217
+rclick 94 154
+dump
+
+# the Box tool draws one box and then is the Select tool again: the next drag selects
+key r
+drag 700 100 800 160
+drag 690 90 900 300
+dump
+
+# Ctrl+Z after choosing the Arrow tool undoes and goes back to Select: this drag selects instead of drawing
+key a
+key ctrl+z
+drag 690 90 900 300
+dump
+
+# in-place editor, the heading case: Ctrl+B on the first line only; every line stays self-contained (no tags shown)
+dclick 1100 600
+wait 3
+type heading
+key shift+enter
+type arst
+key shift+enter
+key shift+enter
+type arst
+key ctrl+home
+key shift+end
+key ctrl+b
+key enter
+dump
+
+# editing again: Backspace, the editor's own Ctrl+Z, more typing
+dclick 1100 600
+wait 3
+key backspace
+key ctrl+z
+type !
+key enter
+dump
+
+# Shift+drag on the canvas pans like the middle button and keeps the selection
+view
+hold shift
+mouse 1000 700
+down 1
+mouse 950 650
+mouse 900 600
+up 1
+release shift
+view
+dump
+
+# Shift+click without moving still adds to the selection
+hold shift
+click 100 100
+release shift
+dump
+
+# a new arrow attaches to the sides nearest where it was pressed and dropped (centers keep the automatic choice)
+key a
+drag 175 100 305 350
+dump
+
+# Settings > Arrow width: every arrow and new ones; one undo step
+arrowwidth 4
+dump
+key ctrl+z
+dump
+
+# keyboard building. In the editor Ctrl+L: a child under the box, arrow from it; Enter makes it and edits it
+dclick 100 100
+wait 3
+key ctrl+l
+wait 2
+key enter
+wait 2
+type Dev
+key enter
+dump
+
+# Ctrl+E on the child: a sibling beside it, arrow from its parent; typing makes it and types into it
+key enter
+wait 3
+key ctrl+e
+wait 2
+type QA
+wait 2
+key enter
+dump
+
+# Ctrl+N in the editor: a box to the right, edited next
+key enter
+wait 3
+key ctrl+n
+wait 2
+type Ops
+key enter
+dump
+
+# Ctrl+Left moves the focus to the nearest box on the left; Down+Right together: the box down and to the right
+key ctrl+left
+wait 2
+dump
+hold ctrl
+keydown down
+keydown right
+wait 2
+keyup down
+keyup right
+release ctrl
+wait 2
+dump
+
+# Ctrl+A on a box: an arrow from it, the arrow keys pick its head, Enter makes it
+key ctrl+a
+wait 2
+key left
+wait 2
+key enter
+wait 2
+dump
+
+# Ctrl+Shift+A on a box: an arrow into it from the box the arrow keys pick
+key ctrl+shift+a
+wait 2
+key left
+wait 2
+key enter
+wait 2
+dump
+
+# Ctrl+L on a selected box (not typing): a child, typed into; keyboard arrows are auto
+key ctrl+l
+wait 2
+key enter
+wait 3
+type Kid
+key enter
+wait 2
+dump
+
+# moving the child far up and right: its auto arrow takes the facing sides again
+key shift+right
+key shift+right
+key shift+right
+key shift+right
+key shift+right
+key shift+up
+key shift+up
+key shift+up
+key shift+up
+key shift+up
+wait 2
+dump
+
+# mouse drag of Dev: its keyboard arrows re-route live; Esc puts everything back; a drop keeps the new routes
+wmouse 100 220
+down
+wmouse 100 520
+wait 2
+dump
+key escape
+wait 2
+up
+dump
+wmouse 40 200
+down
+wmouse 40 600
+wait 2
+up
+wait 2
+dump
+
+# styled document (tests/styled.fchart): styles, the document font and arrow patterns survive opening, select all,
+# duplicate, undo and saving through the UI
+save build/ui_test_plain.fchart
+open tests/styled.fchart
+wait 5
+dump
+key ctrl+a
+wait 2
+key ctrl+d
+wait 3
+dump
+key ctrl+z
+wait 2
+dump
+save build/ui_test_styled.fchart
